@@ -1,0 +1,17 @@
+{
+  "name": "poke-grab",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build -ws",
+    "dev:runner": "npm run dev -w @poke-grab/runner",
+    "dev:extension": "npm run dev -w @poke-grab/extension",
+    "start:runner": "npm run start -w @poke-grab/runner",
+    "playwright:install": "npm run playwright:install -w @poke-grab/runner"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

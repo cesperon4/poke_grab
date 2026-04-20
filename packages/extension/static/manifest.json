@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Poke Grab",
+  "version": "0.0.1",
+  "description": "Control the local Target runner (Playwright) for availability and checkout.",
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Poke Grab"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": ["storage", "notifications"],
+  "host_permissions": ["http://127.0.0.1/*"]
+}
